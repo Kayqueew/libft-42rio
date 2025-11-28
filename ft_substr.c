@@ -10,7 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 #include "libft.h"
-//(len > ft_strlen(s + start)) evita mais byte que o necessario
+
 static char	*subcpy(char const *s, char *str, unsigned int start, size_t len)
 {
 	unsigned int	i;

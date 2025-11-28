@@ -11,7 +11,6 @@
 /* ************************************************************************** */
 #include "libft.h"
 
-// retorna a primeira ocorrencia
 char	*ft_strchr(const char *str, int c)
 {
 	int		i;

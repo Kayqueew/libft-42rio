@@ -11,7 +11,6 @@
 /* ************************************************************************** */
 #include "libft.h"
 
-//     if (nmemb == 0 || size == 0) // é tamanho de count * o numero de unidade
 void	*ft_calloc(size_t count, size_t size)
 {
 	size_t				i;

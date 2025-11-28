@@ -11,7 +11,6 @@
 /* ************************************************************************** */
 #include "libft.h"
 
-// se for menor ele começa de tras pra frente;
 void	*ft_memmove(void *dest, const void *src, size_t count)
 {
 	char	*tmp_dest;

@@ -9,7 +9,7 @@
 /*   Updated: 2025/11/07 23:26:47 by Kayque Roger     ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-int	ft_toupper(int str) // nao precisa do loop
+int	ft_toupper(int str)
 {
 	if (str >= 97 && str <= 122)
 	{

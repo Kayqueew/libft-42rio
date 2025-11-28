@@ -11,9 +11,6 @@
 /* ************************************************************************** */
 #include "libft.h"
 
-// precisa do unsigned pq ele vai de 0 a 255
-//Se char for um número com sinal, seu intervalo típico é de -128 a 127 
-//Se char for um número sem sinal, seu intervalo típico é de 0 a 255 
 int	ft_memcmp(const void *str1, const void *str2, size_t n)
 {
 	size_t				i;

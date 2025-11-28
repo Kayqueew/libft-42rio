@@ -9,9 +9,8 @@
 /*   Updated: 2025/11/07 23:26:47 by Kayque Roger     ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
 #include "libft.h"
-// retorna a ultima ocorrencia
+
 char	*ft_strrchr(const char *str, int c)
 {
 	int		i;
